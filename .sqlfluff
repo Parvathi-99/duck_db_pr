@@ -1,0 +1,6 @@
+[sqlfluff]
+templater = dbt
+dialect = duckdb
+
+[sqlfluff:rules]
+max_line_length = 120

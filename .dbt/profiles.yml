@@ -1,0 +1,8 @@
+my_duckdb_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ./dbt.duckdb      # the DuckDB file will live in your repo folder
+      schema: main            # logical schema inside DuckDB
+      threads: 4
